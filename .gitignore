@@ -1,0 +1,5 @@
+/build/
+*secret*
+*.json
+*.o
+*.exe
